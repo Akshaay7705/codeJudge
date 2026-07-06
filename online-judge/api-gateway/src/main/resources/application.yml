@@ -1,0 +1,65 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        # ── User Service (auth + user management) ──
+        - id: user-service-auth
+          uri: lb://user-service
+          predicates:
+            - Path=/api/auth/**
+
+        - id: user-service-users
+          uri: lb://user-service
+          predicates:
+            - Path=/api/users/**
+
+        # ── Problem Service ──
+        - id: problem-service
+          uri: lb://problem-service
+          predicates:
+            - Path=/api/problems/**
+
+        # ── Submission Service ──
+        - id: submission-service
+          uri: lb://submission-service
+          predicates:
+            - Path=/api/submissions/**
+
+        # ── Leaderboard Service ──
+        - id: leaderboard-service
+          uri: lb://leaderboard-service
+          predicates:
+            - Path=/api/leaderboard/**
+
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowed-origins:
+              - "http://localhost:3000"
+              - "http://localhost:5173"
+            allowed-methods: "*"
+            allowed-headers: "*"
+            allow-credentials: true
+            max-age: 3600
+
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+jwt:
+  secret: codejudge-secret-key-for-jwt-token-generation-must-be-at-least-256-bits-long-2024
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# mvnw17 — Maven wrapper that forces JAVA_HOME to Java 17 (Temurin)
+# Required because system Maven defaults to Homebrew Java 25 which breaks Lombok APT.
+JAVA17_HOME="/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home"
+export JAVA_HOME="$JAVA17_HOME"
+export PATH="$JAVA_HOME/bin:$PATH"
+exec mvn "$@"

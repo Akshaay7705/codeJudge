@@ -1,0 +1,17 @@
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/dto/AuthResponse.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/entity/User.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/repository/UserRepository.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/controller/AuthController.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/service/UserService.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/dto/RegisterRequest.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/config/DataSeeder.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/UserServiceApplication.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/dto/LoginRequest.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/dto/UserProfileResponse.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/controller/UserController.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/config/SecurityConfig.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/entity/Role.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/service/JwtService.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/exception/GlobalExceptionHandler.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/exception/UserAlreadyExistsException.java
+/Users/akshaaybs/Desktop/JAVA_CODE_ENGINE/online-judge/user-service/src/main/java/com/codejudge/user/exception/UserNotFoundException.java
